@@ -11,3 +11,6 @@ Updates can be either performed, ignored once, or skipped.
 
 **Skipping** the update will add an ignore to the Updater, which will inform it that this latest version is to be skipped. 
 If a newer version arrives, or the ignore is removed through the inspector it will inform the user of new updates again.
+
+As it stands git packages are not supported.
+Packages will also be updated to the latest Verified, and not the latest compatible. There exists an unexposed enum to toggle this per package if you want this before I've added the functionality.
