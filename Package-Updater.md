@@ -1,6 +1,8 @@
 Package Updater is a Scriptable Object you can add to your project via _Create/Vertx/Package Updater_. 
 It will update packages that are added to its list at regular intervals (Startup and every 30 minutes.)
 
+![The Package Updater Inspector UI.](http://vertx.xyz/Images/NUtilities/packageUpdater.png)
+
 ### Updating
 When updating there is a dialog that will confirm to the user that an update is desired.  
 Updates can be either performed, ignored once, or skipped.
