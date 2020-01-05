@@ -1,3 +1,4 @@
 ## Utilities
 * [Material Property Remapper](MaterialPropertyRemapper)
-* [Code Generator](CodeGenerator)
+* [EnumToValue](EnumToValue)
+* [Code Generation](CodeGeneration)
