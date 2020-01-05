@@ -14,7 +14,8 @@ public enum Status
 private class ImplementationGroup : EnumToValueDictionary<Status, StatusEffectImplementation> { }
 
 [HideFirstEnumValue]
-[SerializeField] private ImplementationGroup implementations = null;```
+[SerializeField] private ImplementationGroup implementations = null;
+```
 
 ![The Enum To Value Inspector UI.](http://vertx.xyz/Images/NUtilities/enumToValue.png)
 
