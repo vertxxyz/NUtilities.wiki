@@ -20,5 +20,7 @@ private class ImplementationGroup : EnumToValueDictionary<Status, StatusEffectIm
 ![The Enum To Value Inspector UI.](http://vertx.xyz/Images/NUtilities/enumToValue.png)
 
 Here is an example that uses all the features.
+
 The enum is not sequential, so instead of using the light-weight `EnumToValue` class, we must use `EnumToValueDictionary`.
+
 We don't want to display the first enum, None, in the inspector, so we apply the `HideFirstEnumValue` attribute to the field.
