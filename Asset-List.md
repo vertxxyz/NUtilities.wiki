@@ -6,11 +6,11 @@ It displays a formatted list of a type of asset in your project.
 ### Authoring
 
 #### Properties
-Asset List uses [SerializedProperty](https://docs.unity3d.com/ScriptReference/SerializedProperty.html), and so only supports content that is serialised in Unity. 
+Asset List uses [SerializedProperty](https://docs.unity3d.com/ScriptReference/SerializedProperty.html), and so only supports content that is serialised in Unity.  
 Properties are not currently checked for height compatibility, so it is up to you to choose appropriately, and override the Display enum where appropriate.
 
 #### Properties In Arrays
-Arrays are handled as a special case, to display an element inside of them you must choose the array element itself.  
+Arrays are handled as a special case, to display an element inside of them you must choose the array element itself. Nested arrays are not supported.  
 There a couple of methods to filter which element data you wish to display:
 
 **First** - The first element of the array is picked, and the _Drawing Property_ is displayed if possible.
