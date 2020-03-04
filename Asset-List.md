@@ -11,7 +11,7 @@ Properties are not currently checked for height compatibility, so it is up to yo
 
 ##### Array Properties
 Arrays are handled as a special case, and have a couple of methods to filter which element data you wish to display: 
-**First** - The first element of the array is picked, and the _Drawing Property_ is displayed if possible. 
-**By Key** - Elements are iterated until the Key property matches against the query. The query is performed via Regex. The first element who's key property matches the query has the _Drawing Property_ displayed if possible. 
-Eg. When drawing a material's Main texture you would choose the `m_SavedProperties.m_TexEnvs` array, set the Array Indexing to **By Key**, the Key to `first`, the Query to something like `\b(_BaseMap|_MainTex)\b`, and the Array Property Path to `second.m_Texture`
+**First** - The first element of the array is picked, and the _Drawing Property_ is displayed if possible.  
+**By Key** - Elements are iterated until the Key property matches against the query. The query is performed via Regex. The first element who's key property matches the query has the _Drawing Property_ displayed if possible.  
+Eg. When drawing a material's Main texture you would choose the `m_SavedProperties.m_TexEnvs` array, set the Array Indexing to **By Key**, the Key to `first`, the Query to something like `\b(_BaseMap|_MainTex)\b`, and the Array Property Path to `second.m_Texture`  
 **By Index** - A specific element of the array is picked, and the _Drawing Property_ is displayed if possible.
